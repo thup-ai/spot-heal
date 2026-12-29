@@ -1,0 +1,46 @@
+{
+  "name": "@thup-ai/spot-heal",
+  "version": "1.0.0",
+  "description": "Zero-dependency pure-TypeScript 4K Spot Healing Brush & Clone Stamp pixel engine (Telea FMM + Criminisi exemplar + warm-started Red-Black SOR Poisson solver) for browsers, Web Workers, and Node/Bun.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "bun run build"
+  },
+  "keywords": [
+    "spot-healing",
+    "inpainting",
+    "clone-stamp",
+    "poisson-blending",
+    "telea-fmm",
+    "patchmatch",
+    "criminisi",
+    "image-processing",
+    "photo-restoration",
+    "web-worker",
+    "zero-dependency",
+    "typescript"
+  ],
+  "homepage": "https://thup.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thup-ai/spot-heal.git"
+  },
+  "license": "MIT"
+}
